@@ -14,6 +14,8 @@
   <a href="#screenshots">Screenshots</a>
   &nbsp;·&nbsp;
   <a href="#set-up-groq-and-gemini">API key setup</a>
+  &nbsp;·&nbsp;
+  <a href="https://himmy504.github.io/Athar-Studio-Releases/">Website</a>
 </p>
 
 ## Screenshots
