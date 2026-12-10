@@ -1,19 +1,56 @@
-# Athar Studio Releases
+<p align="center">
+  <img src="assets/athar-studio.png" width="84" height="84" alt="Athar Studio logo">
+</p>
 
-Athar Studio is a Windows editor for transcribing, translating, and captioning Arabic lecture clips.
+<h1 align="center">Athar Studio</h1>
 
-## Install on Windows x64
+<p align="center"><strong>Arabic subtitles and video editing for Windows</strong></p>
 
-1. Open Releases and download the Windows x64 setup file. [Download Athar Studio](https://github.com/Himmy504/Athar-Studio-Releases/releases/latest)
-2. Run setup with internet access. It downloads and verifies the media tools used for playback, YouTube import, and export. The beta installer is unsigned.
-3. Open Athar Studio and import a recording or a YouTube link.
+<p align="center">Turn Islamic lectures and Arabic recordings into captioned clips.<br>Transcribe Arabic, review translations against the recording, and export videos or subtitles.</p>
 
-To use Offline Whisper, download a speech model in **Models**. The public Windows installer provides CPU transcription.
+<p align="center">
+  <a href="https://github.com/Himmy504/Athar-Studio-Releases/releases/latest"><strong>Download for Windows x64</strong></a>
+  &nbsp;·&nbsp;
+  <a href="#screenshots">Screenshots</a>
+  &nbsp;·&nbsp;
+  <a href="#set-up-groq-and-gemini">API key setup</a>
+</p>
+
+## Screenshots
+
+![Athar Studio editor showing a vertical preview with Arabic and English subtitles, a caption review pane, a style inspector, and an audio waveform](assets/editor-preview.png)
+
+*Sample project showing Arabic and English caption review.*
+
+| Arabic and Urdu subtitles | Video and subtitle export |
+| --- | --- |
+| [![Arabic and Urdu subtitles rendered with the Nastaliq font in the editor](assets/urdu-subtitles.png)](assets/urdu-subtitles.png) | [![Export settings for an MP4 with burned-in subtitles, aspect ratio, resolution, and frame rate](assets/export-options.png)](assets/export-options.png) |
+
+## From recording to captioned clip
+
+- **Import a recording** from your PC, or paste a YouTube link and import video or audio.
+- **Transcribe Arabic** with Offline Whisper on your CPU or Online Groq with your own key.
+- **Translate and review** Arabic captions in English, Urdu, or another supported language. Use Gemini for a draft, replay individual captions, and approve your edits before export.
+- **Style and export** bilingual captions with right-to-left Arabic and Urdu fonts. Save an SRT file or render a vertical, square, or widescreen MP4 up to 1080p.
+
+## Quick start
+
+1. Open the latest release and download the Windows x64 setup file. A matching SHA-256 checksum is listed alongside it. [Latest release](https://github.com/Himmy504/Athar-Studio-Releases/releases/latest)
+2. Run setup with internet access. It downloads and verifies the media tools Athar Studio uses. The beta installer is unsigned.
+3. Open Athar Studio, import a recording, and select the excerpt you want to caption. For Offline Whisper, download a speech model in **Models**.
 
 ## Set up Groq and Gemini
 
-1. Create a Groq key for **Online Groq** transcription. [Groq API keys](https://console.groq.com/keys)
-2. Create a Gemini key for **Translate with Gemini**. [Gemini API keys](https://aistudio.google.com/apikey)
-3. Open **API keys** in the Athar Studio toolbar. Paste each key under its provider and select **Save key**. Windows stores your keys in Credential Manager.
+1. For online Arabic transcription, create a Groq API key. [Groq API keys](https://console.groq.com/keys)
+2. For translation drafts, create a Gemini API key. [Gemini API keys](https://aistudio.google.com/apikey)
+3. Open **API keys** in the Athar Studio toolbar. Paste and save each key under its provider. Windows stores the keys in Credential Manager.
 
-Use the matching SHA-256 file to check the installer download. This repository hosts public downloads and setup information. [Third-party notices and sources](THIRD-PARTY.md)
+## بالعربية · اردو
+
+<p dir="rtl" lang="ar">أثر ستوديو محرّر فيديو لويندوز لتفريغ المحاضرات العربية وإضافة الترجمة إليها ومراجعتها. يمكنك حفظ الترجمة بصيغة SRT أو تضمينها في فيديو MP4.</p>
+
+<p dir="rtl" lang="ur">اثر اسٹوڈیو ونڈوز کے لیے عربی لیکچرز کو تحریری متن میں بدلنے، اردو ترجمہ بنانے اور سب ٹائٹلز میں ترمیم کرنے کا پروگرام ہے۔ آپ سب ٹائٹلز کو SRT فائل یا MP4 ویڈیو کی صورت میں محفوظ کر سکتے ہیں۔</p>
+
+## Feedback
+
+Include your Athar Studio version, Windows version, and steps to reproduce the issue when reporting a bug. [Report an issue](https://github.com/Himmy504/Athar-Studio-Releases/issues) · [Third-party notices and sources](THIRD-PARTY.md)
