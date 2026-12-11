@@ -20,13 +20,21 @@
 
 ## Screenshots
 
-![Athar Studio editor showing a vertical preview with Arabic and English subtitles, a caption review pane, a style inspector, and an audio waveform](assets/editor-preview.png)
+| Caption Inspector | Brand Kit |
+| --- | --- |
+| [![Caption Inspector with panel and animation choices, bilingual sizes, and placement controls](assets/caption-inspector.png)](assets/caption-inspector.png) | [![Brand Kit with six visual presets and a Keep current positions checkbox](assets/brand-kit.png)](assets/brand-kit.png) |
+| Choose the panel, animation, size, and placement for your captions. | Pick a look for scholar names, lecture credits, channel marks, and source cards. |
 
-*Sample project showing Arabic and English caption review.*
+<details>
+<summary>Workspace, Urdu subtitles, and export</summary>
+
+![Sample project showing Arabic and English caption review in the full Athar Studio workspace](assets/editor-preview.png)
 
 | Arabic and Urdu subtitles | Video and subtitle export |
 | --- | --- |
-| [![Arabic and Urdu subtitles rendered with the Nastaliq font in the editor](assets/urdu-subtitles.png)](assets/urdu-subtitles.png) | [![Export settings for an MP4 with burned-in subtitles, aspect ratio, resolution, and frame rate](assets/export-options.png)](assets/export-options.png) |
+| [![Arabic and Urdu subtitles rendered in Nastaliq](assets/urdu-subtitles.png)](assets/urdu-subtitles.png) | [![MP4 and SRT export settings](assets/export-options.png)](assets/export-options.png) |
+
+</details>
 
 ## From recording to captioned clip
 
