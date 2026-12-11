@@ -20,10 +20,13 @@
 
 ## Screenshots
 
-| Caption Inspector | Brand Kit |
-| --- | --- |
-| [![Caption Inspector with panel and animation choices, bilingual sizes, and placement controls](assets/caption-inspector.png)](assets/caption-inspector.png) | [![Brand Kit with six visual presets and a Keep current positions checkbox](assets/brand-kit.png)](assets/brand-kit.png) |
-| Choose the panel, animation, size, and placement for your captions. | Pick a look for scholar names, lecture credits, channel marks, and source cards. |
+### Caption Inspector
+
+[![The Athar Studio editor showing a subtitled Arabic lecture alongside the updated caption styling, size, and placement controls](assets/caption-inspector.png)](assets/caption-inspector.png)
+
+### Brand Kit
+
+[![The Athar Studio editor with the lecture preview and the expanded Brand Kit chooser showing all six presets](assets/brand-kit.png)](assets/brand-kit.png)
 
 <details>
 <summary>Workspace, Urdu subtitles, and export</summary>
